@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "login": "Frqme21",
+  "seed": "#FFFFFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "projects",
+    "stack",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "FRQME",
+    "subtitle": "Systems · firmware · Linux · web. Building software from the ground up.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "terminal",
+        "label": "Systems & firmware"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "monochrome"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Systems developer · firmware & tools"
+      },
+      {
+        "icon": "terminal",
+        "label": "Linux utilities & developer experience"
+      },
+      {
+        "icon": "language",
+        "label": "Web apps, plugins & interfaces"
+      },
+      {
+        "icon": "bolt",
+        "label": "Less noise. More engineering."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "Systems & tools",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:archlinux",
+            "label": "Arch"
+          },
+          {
+            "icon": "brand:hyprland",
+            "label": "Hyprland"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "Actions"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "Aero",
+      "novalinux",
+      "Galaxy",
+      "notify",
+      "Cinematic-Camera",
+      "Just-Let-Me-Do-It"
+    ],
+    "overrides": {
+      "Aero": {
+        "icon": "brand:rust",
+        "text": "Async, universal package-management shell with a breathing-air UI."
+      },
+      "novalinux": {
+        "icon": "brand:linux",
+        "text": "Live-boot a desktop or WM into RAM, then install it when you're ready."
+      },
+      "Galaxy": {
+        "icon": "brand:python",
+        "text": "A Neovim-inspired editor built for speed, comfort and aesthetics."
+      },
+      "notify": {
+        "icon": "brand:rust",
+        "text": "Rust systems tooling with an emphasis on lightweight native performance."
+      },
+      "Cinematic-Camera": {
+        "icon": "brand:openjdk",
+        "text": "A Paper plugin for smooth, path-driven cinematic camera moves."
+      },
+      "Just-Let-Me-Do-It": {
+        "icon": "brand:openjdk",
+        "text": "Source for my Minecraft mod published on Modrinth."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/Frqme21"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "shape": "soft",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "monochrome",
+        "url": "https://monochrome-aero.pages.dev",
+        "style": "filled"
+      },
+      {
+        "icon": "terminal",
+        "label": "headless",
+        "url": "https://head-less.pages.dev",
+        "style": "tonal"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "NovaWM",
+        "url": "https://github.com/nova-wm",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}

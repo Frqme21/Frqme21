@@ -1,188 +1,27 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:050505,100:171717&text=FRQME&fontColor=ffffff&fontSize=68&fontAlignY=45&desc=SYSTEMS%20%E2%80%A2%20FIRMWARE%20%E2%80%A2%20LINUX%20%E2%80%A2%20WEB&descSize=12&descAlignY=72&animation=fadeIn" width="100%" />
-
-<a href="https://github.com/Frqme21"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2800&pause=900&color=BDBDBD&center=true&vCenter=true&repeat=true&width=600&height=35&lines=Building+software+from+the+ground+up.;Systems+development+%2F+Low-level+firmware.;Linux+tools+%2F+Developer+experience.;Engineering+at+the+intersection+of+speed+and+design." alt="Animated introduction" /></a>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-FFFFFF?style=flat-square&logo=github&logoColor=000000)](https://github.com/Frqme21)
-[![Projects](https://img.shields.io/badge/PROJECTS-171717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Frqme21?tab=repositories)
-[![Monochrome Aero](https://img.shields.io/badge/BUILDING-MONOCHROME-171717?style=flat-square&logo=airplayaudio&logoColor=FFFFFF)](https://github.com/monochrome-aero)
-
-</div>
-
----
-
 <div align="center">
 
-### `01 / PROFILE`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m FRQME"></picture>
 
-**Systems Developer** · Low-level Firmware & Tools · Linux & Web Developer
+<a href="https://github.com/Frqme21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="github"></picture></a>
 
-I build software across the stack — from system-level tools and Linux utilities to developer applications, plugins, and web experiences.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-Currently building **[monochrome](https://monochrome-aero.pages.dev)**.
-and **[headless](https://head-less.pages.dev)**.
-and **[NovaWM](https://github.com/nova-wm)**.
-<br/>
+<a href="https://github.com/Frqme21/Aero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aero-dark.svg"><img src="assets/project-aero-light.svg" width="49%" alt="Aero"></picture></a>&nbsp;<a href="https://github.com/Frqme21/novalinux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-novalinux-dark.svg"><img src="assets/project-novalinux-light.svg" width="49%" alt="novalinux"></picture></a>
 
-<img src="https://img.shields.io/badge/PHILOSOPHY-LESS%20NOISE.%20MORE%20ENGINEERING.-FFFFFF?style=flat-square&labelColor=080808" />
+<a href="https://github.com/Frqme21/Galaxy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-galaxy-dark.svg"><img src="assets/project-galaxy-light.svg" width="49%" alt="Galaxy"></picture></a>&nbsp;<a href="https://github.com/Frqme21/notify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-notify-dark.svg"><img src="assets/project-notify-light.svg" width="49%" alt="notify"></picture></a>
 
-</div>
+<a href="https://github.com/Frqme21/Cinematic-Camera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cinematic-camera-dark.svg"><img src="assets/project-cinematic-camera-light.svg" width="49%" alt="Cinematic-Camera"></picture></a>&nbsp;<a href="https://github.com/Frqme21/Just-Let-Me-Do-It"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-just-let-me-do-it-dark.svg"><img src="assets/project-just-let-me-do-it-light.svg" width="49%" alt="Just-Let-Me-Do-It"></picture></a>
 
-## `02 / SELECTED WORKS`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-### ◈ Aero
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-<a href="https://github.com/Frqme21/Aero"><img src="https://img.shields.io/badge/RUST-FFFFFF?style=flat-square&logo=rust&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/PACKAGE%20MANAGEMENT-171717?style=flat-square&labelColor=080808" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-An asynchronous, universal package-management shell with a breathing-air UI.
+<a href="https://monochrome-aero.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="monochrome"></picture></a>&nbsp;&nbsp;<a href="https://head-less.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="headless"></picture></a>&nbsp;&nbsp;<a href="https://github.com/nova-wm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="NovaWM"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Frqme21?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-4-dark.svg"><img src="assets/button-4-light.svg" width="auto" alt="All repositories"></picture></a>
 
-Designed around a unified experience for multiple package ecosystems.
-
-**Targets:** AUR makepkg
-
-[↗ Explore repository](https://github.com/Frqme21/Aero)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ NovaLinux
-
-<a href="https://github.com/Frqme21/novalinux"><img src="https://img.shields.io/badge/SHELL-FFFFFF?style=flat-square&logo=gnubash&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/LINUX-171717?style=flat-square&labelColor=080808" />
-
-A Linux distribution concept for exploring desktop environments and window managers through a live environment running in RAM.
-
-Configure your environment and install it when you're ready.
-
-[↗ Explore repository](https://github.com/Frqme21/novalinux)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Galaxy
-
-<a href="https://github.com/Frqme21/Galaxy"><img src="https://img.shields.io/badge/PYTHON-FFFFFF?style=flat-square&logo=python&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/EDITOR-171717?style=flat-square&labelColor=080808" />
-
-A modern, Neovim-inspired editor focused on speed, comfort, simplicity, and aesthetics.
-
-Developer tooling without sacrificing the experience.
-
-[↗ Explore repository](https://github.com/Frqme21/Galaxy)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ notify
-
-<a href="https://github.com/Frqme21/notify"><img src="https://img.shields.io/badge/RUST-FFFFFF?style=flat-square&logo=rust&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/SYSTEMS-171717?style=flat-square&labelColor=080808" />
-
-A Rust project in the systems and tooling space.
-
-Built with an emphasis on lightweight software and native performance.
-
-[↗ Explore repository](https://github.com/Frqme21/notify)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Cinematic-Camera
-
-<a href="https://github.com/Frqme21/Cinematic-Camera"><img src="https://img.shields.io/badge/JAVA-FFFFFF?style=flat-square&logo=openjdk&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/MINECRAFT-171717?style=flat-square&labelColor=080808" />
-
-A Paper server plugin for creating smooth, cinematic camera movements.
-
-Made for controlled camera paths and better in-game presentation.
-
-[↗ Explore repository](https://github.com/Frqme21/Cinematic-Camera)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Just Let Me Do It
-
-<a href="https://github.com/Frqme21/Just-Let-Me-Do-It"><img src="https://img.shields.io/badge/JAVA-FFFFFF?style=flat-square&logo=openjdk&logoColor=000000" /></a>
-<img src="https://img.shields.io/badge/MODDING-171717?style=flat-square&labelColor=080808" />
-
-The source code for my Minecraft mod published on Modrinth.
-
-A small example of my work in the Minecraft modding ecosystem.
-
-[↗ Explore repository](https://github.com/Frqme21/Just-Let-Me-Do-It)
-
-</td>
-</tr>
-</table>
-
-## `03 / TECHNOLOGY`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=rust,java,python,js,ts,html,css,linux,bash,git,github&theme=dark&perline=11" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SYSTEMS%20%26%20FIRMWARE-0A0A0A?style=for-the-badge&labelColor=FFFFFF&color=0A0A0A" />
-<img src="https://img.shields.io/badge/LINUX%20%26%20TOOLING-0A0A0A?style=for-the-badge&labelColor=FFFFFF&color=0A0A0A" />
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0A0A0A?style=for-the-badge&labelColor=FFFFFF&color=0A0A0A" />
-
-</div>
-
-## `04 / GITHUB METRICS`
-
-<div align="center">
-
-<a href="https://github.com/Frqme21">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Frqme21&show_icons=true&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=B0B0B0&icon_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/Frqme21">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frqme21&layout=compact&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=B0B0B0&langs_count=8" alt="Most used programming languages" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Frqme21&hide_border=true&background=080808&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=B0B0B0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="GitHub contribution streak" width="70%" />
-
-</div>
-
-## `05 / CONTRIBUTION GRAPH`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Frqme21&bg_color=080808&color=B0B0B0&line=FFFFFF&point=FFFFFF&area=true&area_color=303030&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" width="100%" alt="Contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### ENGINEERED WITH INTENTION.
-
-<sub>Independent development · Open-source software · Continuous experimentation</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Frqme21">GITHUB</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/monochrome-aero">MONOCHROME</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Frqme21&style=flat-square&color=171717&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://metawka.github.io/expressive-profile/?from=Frqme21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>

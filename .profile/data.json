@@ -1,0 +1,734 @@
+{
+ "key": "78109245",
+ "stars": 19,
+ "contributions": 376,
+ "repos": 54,
+ "followers": 6,
+ "languages": [
+  [
+   "Kotlin",
+   1702645
+  ],
+  [
+   "TypeScript",
+   1133668
+  ],
+  [
+   "HTML",
+   559116
+  ],
+  [
+   "Python",
+   546714
+  ],
+  [
+   "Rust",
+   321202
+  ],
+  [
+   "Java",
+   304171
+  ],
+  [
+   "CSS",
+   224177
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 21,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 34,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 22,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 5,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "Cinematic-Camera",
+   "url": "https://github.com/Frqme21/Cinematic-Camera",
+   "text": "a plugin to create smooth camera movements in a paper server",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Galaxy",
+   "url": "https://github.com/Frqme21/Galaxy",
+   "text": "Galaxy is a modern neovim like editor designed  for maximum speed + comfort + looks and simplicity",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Just-Let-Me-Do-It",
+   "url": "https://github.com/Frqme21/Just-Let-Me-Do-It",
+   "text": "the source code for the just let me do it mod on modrinth",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "notify",
+   "url": "https://github.com/Frqme21/notify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "novalinux",
+   "url": "https://github.com/Frqme21/novalinux",
+   "text": "a linux distro that lets you live boot into ram a DE or WM and then config it and install it",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "distro",
+    "linux",
+    "ram"
+   ]
+  },
+  {
+   "name": "Aero",
+   "url": "https://github.com/Frqme21/Aero",
+   "text": "Aero - async universal package shell with a breathing air UI (pacman/cachy/AUR/flatpak/snap/apt/dnf)",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Nori",
+   "url": "https://github.com/Frqme21/Nori",
+   "text": "a customizable futuristic launcher for android with a combination off frosted glass and material 3",
+   "fork": false,
+   "stars": 8,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-launcher",
+    "android-ui",
+    "launcher"
+   ]
+  },
+  {
+   "name": "m3l",
+   "url": "https://github.com/Frqme21/m3l",
+   "text": "Minimal Material 3 launcher-style Android app",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "lsp-layout-style-protocol",
+   "url": "https://github.com/Frqme21/lsp-layout-style-protocol",
+   "text": "a  skill for ai agents to build clean formatted animated responsive smooth scrolling 3d  / not sites",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "skill",
+    "skill-md",
+    "skills"
+   ]
+  },
+  {
+   "name": "MCAlerts",
+   "url": "https://github.com/Frqme21/MCAlerts",
+   "text": "a plugin to show israel rocket alarms in minecraft",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "docky",
+   "url": "https://github.com/Frqme21/docky",
+   "text": "A glassy, widget-first Android 15 launcher — frosted dock, live audio visualizer, and real system widgets.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-launcher",
+    "home-screen",
+    "jetpack-compose",
+    "kotlin"
+   ]
+  },
+  {
+   "name": "1st-quickshell-rice",
+   "url": "https://github.com/Frqme21/1st-quickshell-rice",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Aero",
+   "url": "https://github.com/Frqme21/Aero",
+   "text": "Aero - async universal package shell with a breathing air UI (pacman/cachy/AUR/flatpak/snap/apt/dnf)",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "novalinux",
+   "url": "https://github.com/Frqme21/novalinux",
+   "text": "a linux distro that lets you live boot into ram a DE or WM and then config it and install it",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "distro",
+    "linux",
+    "ram"
+   ]
+  },
+  {
+   "name": "dark-glowy-dots",
+   "url": "https://github.com/Frqme21/dark-glowy-dots",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "dms-visual-guide",
+   "url": "https://github.com/Frqme21/dms-visual-guide",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "evohacks-investigation",
+   "url": "https://github.com/Frqme21/evohacks-investigation",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "wengcheng",
+   "url": "https://github.com/Frqme21/wengcheng",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "MSP-Manim-Style-protocol",
+   "url": "https://github.com/Frqme21/MSP-Manim-Style-protocol",
+   "text": "a variation off my LSP project but for manim animations instead off nextjs websites",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "DMS-emojis",
+   "url": "https://github.com/Frqme21/DMS-emojis",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Velocity",
+   "url": "https://github.com/Frqme21/Velocity",
+   "text": "First person parkour sandbox with real physics, grapple lines, katana combat, eight levels, and a live level editor. Play at https://play-velocity.pages.dev",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "uosint",
+   "url": "https://github.com/Frqme21/uosint",
+   "text": "Ultimate OSINT: cross-reference 10 sources (DarkCurl, Maigret, Sherlock, WhatsMyName, Holehe, socialscan, Hudson Rock, EmailRep, HIBP, DNS) and only report verified findings. CC BY-NC 4.0.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "headless-releases",
+   "url": "https://github.com/Frqme21/headless-releases",
+   "text": "releases for headless - https://head-less.pages.dev/",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "monochrome-font",
+   "url": "https://github.com/Frqme21/monochrome-font",
+   "text": "A minimal, fully rounded monoline sans for aviation displays. Generated from source: three weights, tabular figures, every terminal and corner round.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aviation",
+    "font",
+    "font-generator",
+    "fonttools",
+    "monoline",
+    "monospace",
+    "opentype",
+    "python",
+    "truetype",
+    "typeface"
+   ]
+  },
+  {
+   "name": "WebFlash",
+   "url": "https://github.com/Frqme21/WebFlash",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "NDeX",
+   "url": "https://github.com/Frqme21/NDeX",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "InlineHeadsLib",
+   "url": "https://github.com/Frqme21/InlineHeadsLib",
+   "text": "Lightweight library for rendering player heads as inline text in Minecraft",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "SmashThePing",
+   "url": "https://github.com/Frqme21/SmashThePing",
+   "text": "the most popular plugin for optimizing stunslams in macepvp for paper/purpur servers",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "retro-hyprland-dots",
+   "url": "https://github.com/Frqme21/retro-hyprland-dots",
+   "text": "a waybar+hyprland dot setup to make it have a old retro look",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "void-nav",
+   "url": "https://github.com/Frqme21/void-nav",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "notify",
+   "url": "https://github.com/Frqme21/notify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "UnstableCore-Issues",
+   "url": "https://github.com/Frqme21/UnstableCore-Issues",
+   "text": "a issue report repo for my UnstableCore plugin on modrinth  https://modrinth.com/plugin/unstablecore",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "FrqmeUI",
+   "url": "https://github.com/Frqme21/FrqmeUI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "fontblock",
+   "url": "https://github.com/Frqme21/fontblock",
+   "text": "a minecraft plugin that lets you block certain words and every varity off font",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "stunnable",
+   "url": "https://github.com/Frqme21/stunnable",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "blender",
+   "url": "https://github.com/Frqme21/blender",
+   "text": "a sh script to randomly cycle windows on hyprland",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "trialbot",
+   "url": "https://github.com/Frqme21/trialbot",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "unconstruct",
+   "url": "https://github.com/Frqme21/unconstruct",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "trialmod",
+   "url": "https://github.com/Frqme21/trialmod",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "trial-plugin",
+   "url": "https://github.com/Frqme21/trial-plugin",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "constract-gui",
+   "url": "https://github.com/Frqme21/constract-gui",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "constract-mcp-tool",
+   "url": "https://github.com/Frqme21/constract-mcp-tool",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "mcp-project-briefer",
+   "url": "https://github.com/Frqme21/mcp-project-briefer",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "TabbedDiscord",
+   "url": "https://github.com/Frqme21/TabbedDiscord",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Cinematic-Camera",
+   "url": "https://github.com/Frqme21/Cinematic-Camera",
+   "text": "a plugin to create smooth camera movements in a paper server",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "template",
+   "url": "https://github.com/Frqme21/template",
+   "text": "my paper plugin 1.21.11 template",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "glassmorphism",
+   "url": "https://github.com/Frqme21/glassmorphism",
+   "text": "a plugin for ricing vencord",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Just-Let-Me-Do-It",
+   "url": "https://github.com/Frqme21/Just-Let-Me-Do-It",
+   "text": "the source code for the just let me do it mod on modrinth",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "register",
+   "url": "https://github.com/Frqme21/register",
+   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "novashell",
+   "url": "https://github.com/Frqme21/novashell",
+   "text": "Modular desktop ricing engine for Wayland — widgets, themes, hot-reload",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Frqme21",
+   "url": "https://github.com/Frqme21/Frqme21",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Flux",
+   "url": "https://github.com/Frqme21/Flux",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Galaxy",
+   "url": "https://github.com/Frqme21/Galaxy",
+   "text": "Galaxy is a modern neovim like editor designed  for maximum speed + comfort + looks and simplicity",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "discord.sh",
+   "url": "https://github.com/Frqme21/discord.sh",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "hypr-glass-dots",
+   "url": "https://github.com/Frqme21/hypr-glass-dots",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "OpenTEX",
+   "url": "https://github.com/Frqme21/OpenTEX",
+   "text": "a texture extractor from a glb file",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "OpenMC",
+   "url": "https://github.com/Frqme21/OpenMC",
+   "text": "A Open Source Command Line Tool To View Minecraft 3D Models In The Browser",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "OpenGLB",
+   "url": "https://github.com/Frqme21/OpenGLB",
+   "text": "a open source GLB to Minecraft model converter",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ilprac-retheme",
+   "url": "https://github.com/Frqme21/ilprac-retheme",
+   "text": "a retheme made by frqme for israelpractice",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "rain-launcher-releases",
+   "url": "https://github.com/Frqme21/rain-launcher-releases",
+   "text": "Release binaries for Rain Launcher",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
