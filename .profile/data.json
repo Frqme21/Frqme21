@@ -1,5 +1,5 @@
 {
- "key": "d9e1590b",
+ "key": "dfc976aa",
  "stars": 18,
  "contributions": 381,
  "repos": 55,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
