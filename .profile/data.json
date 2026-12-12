@@ -1,5 +1,5 @@
 {
- "key": "dfc976aa",
+ "key": "e5b19449",
  "stars": 18,
  "contributions": 381,
  "repos": 55,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
