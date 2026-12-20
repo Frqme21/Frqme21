@@ -1,6 +1,6 @@
 {
- "key": "6164fc6c",
- "stars": 19,
+ "key": "90fcef4c",
+ "stars": 18,
  "contributions": 381,
  "repos": 55,
  "followers": 6,
@@ -203,15 +203,6 @@
    ]
   },
   {
-   "name": "m3l",
-   "url": "https://github.com/Frqme21/m3l",
-   "text": "Minimal Material 3 launcher-style Android app",
-   "fork": false,
-   "stars": 2,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
    "name": "lsp-layout-style-protocol",
    "url": "https://github.com/Frqme21/lsp-layout-style-protocol",
    "text": "a  skill for ai agents to build clean formatted animated responsive smooth scrolling 3d  / not sites",
@@ -249,6 +240,15 @@
     "jetpack-compose",
     "kotlin"
    ]
+  },
+  {
+   "name": "m3l",
+   "url": "https://github.com/Frqme21/m3l",
+   "text": "Minimal Material 3 launcher-style Android app",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "1st-quickshell-rice",
